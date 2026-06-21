@@ -1,0 +1,8 @@
+SOC REPORT
+
+IP: 185.129.62.14 | Attempts: 11 | Severity: HIGH | Possible brute-force activity
+IP: 185.91.238.15 | Attempts: 9 | Severity: MEDIUM | Possible brute-force activity
+IP: 203.0.113.77 | Attempts: 12 | Severity: HIGH | Possible brute-force activity
+IP: 45.83.192.21 | Attempts: 9 | Severity: MEDIUM | Possible brute-force activity
+IP: 62.210.113.8 | Attempts: 10 | Severity: HIGH | Possible brute-force activity
+IP: 91.200.12.44 | Attempts: 9 | Severity: MEDIUM | Possible brute-force activity

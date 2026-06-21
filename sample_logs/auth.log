@@ -1,0 +1,300 @@
+﻿Jun 21 00:00:00 ubuntu-soc sshd[1200]: Failed password for invalid user admin from 185.91.238.15 port 20000 ssh2
+Jun 21 00:04:00 ubuntu-soc sshd[1229]: Failed password for root from 185.91.238.15 port 22053 ssh2
+Jun 21 00:09:00 ubuntu-soc sshd[1258]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.91.238.15  user=root
+Jun 21 00:14:00 ubuntu-soc sshd[1287]: Failed password for invalid user ubuntu from 185.91.238.15 port 24213 ssh2
+Jun 21 00:19:00 ubuntu-soc sshd[1316]: Accepted publickey for alice from 10.8.0.9 port 26148 ssh2: ED25519 SHA256:c77d1aaf35024a43
+Jun 21 00:24:00 ubuntu-soc sudo:   marko : TTY=pts/1 ; PWD=/home/marko ; USER=root ; COMMAND=/usr/bin/passwd ivan
+Jun 21 00:28:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by ivan(uid=0)
+Jun 21 00:33:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 00:38:00 ubuntu-soc systemd-logind[388]: New session 1008 of user backup.
+Jun 21 00:43:00 ubuntu-soc systemd-logind[399]: Removed session 1009.
+Jun 21 00:48:00 ubuntu-soc CRON[630]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 00:52:00 ubuntu-soc CRON[643]: pam_unix(cron:session): session closed for user root
+Jun 21 00:57:00 ubuntu-soc sshd[1548]: Accepted password for ivan from 10.8.0.9 port 28348 ssh2
+Jun 21 01:02:00 ubuntu-soc sshd[1577]: Connection closed by authenticating user root 185.91.238.15 port 21261 [preauth]
+Jun 21 01:07:00 ubuntu-soc sshd[1606]: Received disconnect from 203.0.113.77 port 22742:11: disconnected by user [preauth]
+Jun 21 01:12:00 ubuntu-soc sshd[1635]: Failed password for invalid user student from 185.91.238.15 port 21455 ssh2
+Jun 21 01:16:00 ubuntu-soc sshd[1664]: Failed password for root from 185.91.238.15 port 22848 ssh2
+Jun 21 01:21:00 ubuntu-soc sshd[1693]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.91.238.15  user=root
+Jun 21 01:26:00 ubuntu-soc sshd[1722]: Failed password for invalid user ubuntu from 185.91.238.15 port 25278 ssh2
+Jun 21 01:31:00 ubuntu-soc sshd[1751]: Accepted publickey for deploy from 10.8.0.9 port 26703 ssh2: ED25519 SHA256:7ede62120fc34e9c
+Jun 21 01:36:00 ubuntu-soc sudo:   backup : TTY=pts/0 ; PWD=/home/backup ; USER=root ; COMMAND=/usr/bin/tail -n 50 /var/log/auth.log
+Jun 21 01:40:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by webadmin(uid=0)
+Jun 21 01:45:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 01:50:00 ubuntu-soc systemd-logind[553]: New session 1023 of user marko.
+Jun 21 01:55:00 ubuntu-soc systemd-logind[564]: Removed session 1024.
+Jun 21 02:00:00 ubuntu-soc CRON[825]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 02:04:00 ubuntu-soc CRON[838]: pam_unix(cron:session): session closed for user root
+Jun 21 02:09:00 ubuntu-soc sshd[1983]: Accepted password for ivan from 192.168.1.24 port 28783 ssh2
+Jun 21 02:14:00 ubuntu-soc sshd[2012]: Connection closed by authenticating user root 91.200.12.44 port 22716 [preauth]
+Jun 21 02:19:00 ubuntu-soc sshd[2041]: Received disconnect from 45.83.192.21 port 23537:11: disconnected by user [preauth]
+Jun 21 02:24:00 ubuntu-soc sshd[2070]: Failed password for invalid user postgres from 91.200.12.44 port 22910 ssh2
+Jun 21 02:28:00 ubuntu-soc sshd[2099]: Failed password for root from 91.200.12.44 port 23643 ssh2
+Jun 21 02:33:00 ubuntu-soc sshd[2128]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=91.200.12.44  user=root
+Jun 21 02:38:00 ubuntu-soc sshd[2157]: Failed password for invalid user ubuntu from 91.200.12.44 port 26343 ssh2
+Jun 21 02:43:00 ubuntu-soc sshd[2186]: Accepted publickey for alice from 192.168.1.24 port 27258 ssh2: ED25519 SHA256:be860af9dabb45de
+Jun 21 02:48:00 ubuntu-soc sudo:   marko : TTY=pts/3 ; PWD=/home/marko ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh -n 20
+Jun 21 02:52:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by ivan(uid=0)
+Jun 21 02:57:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 03:02:00 ubuntu-soc systemd-logind[718]: New session 1038 of user backup.
+Jun 21 03:07:00 ubuntu-soc systemd-logind[729]: Removed session 1039.
+Jun 21 03:12:00 ubuntu-soc CRON[1020]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 03:16:00 ubuntu-soc CRON[1033]: pam_unix(cron:session): session closed for user root
+Jun 21 03:21:00 ubuntu-soc sshd[2418]: Accepted password for ivan from 192.168.1.24 port 29218 ssh2
+Jun 21 03:26:00 ubuntu-soc sshd[2447]: Connection closed by authenticating user root 91.200.12.44 port 24171 [preauth]
+Jun 21 03:31:00 ubuntu-soc sshd[2476]: Received disconnect from 45.83.192.21 port 24332:11: disconnected by user [preauth]
+Jun 21 03:36:00 ubuntu-soc sshd[2505]: Failed password for invalid user git from 91.200.12.44 port 24365 ssh2
+Jun 21 03:40:00 ubuntu-soc sshd[2534]: Failed password for root from 91.200.12.44 port 24438 ssh2
+Jun 21 03:45:00 ubuntu-soc sshd[2563]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=91.200.12.44  user=root
+Jun 21 03:50:00 ubuntu-soc sshd[2592]: Failed password for invalid user ubuntu from 91.200.12.44 port 27408 ssh2
+Jun 21 03:55:00 ubuntu-soc sshd[2621]: Accepted publickey for deploy from 192.168.1.24 port 27813 ssh2: ED25519 SHA256:db436195cac94771
+Jun 21 04:00:00 ubuntu-soc sudo:   backup : TTY=pts/2 ; PWD=/home/backup ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jun 21 04:04:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by webadmin(uid=0)
+Jun 21 04:09:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 04:14:00 ubuntu-soc systemd-logind[883]: New session 1053 of user marko.
+Jun 21 04:19:00 ubuntu-soc systemd-logind[894]: Removed session 1054.
+Jun 21 04:24:00 ubuntu-soc CRON[1215]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 04:28:00 ubuntu-soc CRON[1228]: pam_unix(cron:session): session closed for user root
+Jun 21 04:33:00 ubuntu-soc sshd[2853]: Accepted password for ivan from 192.168.1.24 port 29653 ssh2
+Jun 21 04:38:00 ubuntu-soc sshd[2882]: Connection closed by authenticating user root 91.200.12.44 port 25626 [preauth]
+Jun 21 04:43:00 ubuntu-soc sshd[2911]: Received disconnect from 45.83.192.21 port 25127:11: disconnected by user [preauth]
+Jun 21 04:48:00 ubuntu-soc sshd[2940]: Failed password for invalid user support from 91.200.12.44 port 25820 ssh2
+Jun 21 04:52:00 ubuntu-soc sshd[2969]: Failed password for root from 91.200.12.44 port 25233 ssh2
+Jun 21 04:57:00 ubuntu-soc sshd[2998]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=91.200.12.44  user=root
+Jun 21 05:02:00 ubuntu-soc sshd[3027]: Failed password for invalid user ubuntu from 91.200.12.44 port 28473 ssh2
+Jun 21 05:07:00 ubuntu-soc sshd[3056]: Accepted publickey for alice from 192.168.1.24 port 28368 ssh2: ED25519 SHA256:928f0a710cb544e3
+Jun 21 05:12:00 ubuntu-soc sudo:   marko : TTY=pts/1 ; PWD=/home/marko ; USER=root ; COMMAND=/usr/bin/apt upgrade
+Jun 21 05:16:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by ivan(uid=0)
+Jun 21 05:21:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 05:26:00 ubuntu-soc systemd-logind[1048]: New session 1068 of user backup.
+Jun 21 05:31:00 ubuntu-soc systemd-logind[1059]: Removed session 1069.
+Jun 21 05:36:00 ubuntu-soc CRON[1410]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 05:40:00 ubuntu-soc CRON[1423]: pam_unix(cron:session): session closed for user root
+Jun 21 05:45:00 ubuntu-soc sshd[3288]: Accepted password for ivan from 192.168.1.24 port 30088 ssh2
+Jun 21 05:50:00 ubuntu-soc sshd[3317]: Connection closed by authenticating user root 91.200.12.44 port 27081 [preauth]
+Jun 21 05:55:00 ubuntu-soc sshd[3346]: Received disconnect from 45.83.192.21 port 25922:11: disconnected by user [preauth]
+Jun 21 06:00:00 ubuntu-soc sshd[3375]: Failed password for invalid user oracle from 203.0.113.77 port 27275 ssh2
+Jun 21 06:04:00 ubuntu-soc sshd[3404]: Failed password for root from 203.0.113.77 port 26028 ssh2
+Jun 21 06:09:00 ubuntu-soc sshd[3433]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77  user=root
+Jun 21 06:14:00 ubuntu-soc sshd[3462]: Failed password for invalid user ubuntu from 203.0.113.77 port 29538 ssh2
+Jun 21 06:19:00 ubuntu-soc sshd[3491]: Accepted publickey for deploy from 172.16.5.20 port 28923 ssh2: ED25519 SHA256:cc844e73b3554283
+Jun 21 06:24:00 ubuntu-soc sudo:   backup : TTY=pts/0 ; PWD=/home/backup ; USER=root ; COMMAND=/usr/bin/apt update
+Jun 21 06:28:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by webadmin(uid=0)
+Jun 21 06:33:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 06:38:00 ubuntu-soc systemd-logind[313]: New session 1083 of user marko.
+Jun 21 06:43:00 ubuntu-soc systemd-logind[324]: Removed session 1084.
+Jun 21 06:48:00 ubuntu-soc CRON[605]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 06:52:00 ubuntu-soc CRON[618]: pam_unix(cron:session): session closed for user root
+Jun 21 06:57:00 ubuntu-soc sshd[3723]: Accepted password for ivan from 172.16.5.20 port 30523 ssh2
+Jun 21 07:02:00 ubuntu-soc sshd[3752]: Connection closed by authenticating user root 203.0.113.77 port 28536 [preauth]
+Jun 21 07:07:00 ubuntu-soc sshd[3781]: Received disconnect from 62.210.113.8 port 26717:11: disconnected by user [preauth]
+Jun 21 07:12:00 ubuntu-soc sshd[3810]: Failed password for invalid user test from 203.0.113.77 port 28730 ssh2
+Jun 21 07:16:00 ubuntu-soc sshd[3839]: Failed password for root from 203.0.113.77 port 26823 ssh2
+Jun 21 07:21:00 ubuntu-soc sshd[3868]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77  user=root
+Jun 21 07:26:00 ubuntu-soc sshd[3897]: Failed password for invalid user ubuntu from 203.0.113.77 port 30603 ssh2
+Jun 21 07:31:00 ubuntu-soc sshd[3926]: Accepted publickey for alice from 172.16.5.20 port 29478 ssh2: ED25519 SHA256:db5d306a645548d0
+Jun 21 07:36:00 ubuntu-soc sudo:   marko : TTY=pts/3 ; PWD=/home/marko ; USER=root ; COMMAND=/usr/bin/id
+Jun 21 07:40:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by ivan(uid=0)
+Jun 21 07:45:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 07:50:00 ubuntu-soc systemd-logind[478]: New session 1098 of user backup.
+Jun 21 07:55:00 ubuntu-soc systemd-logind[489]: Removed session 1099.
+Jun 21 08:00:00 ubuntu-soc CRON[800]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 08:04:00 ubuntu-soc CRON[813]: pam_unix(cron:session): session closed for user root
+Jun 21 08:09:00 ubuntu-soc sshd[4158]: Accepted password for ivan from 172.16.5.20 port 30958 ssh2
+Jun 21 08:14:00 ubuntu-soc sshd[4187]: Connection closed by authenticating user root 203.0.113.77 port 29991 [preauth]
+Jun 21 08:19:00 ubuntu-soc sshd[4216]: Received disconnect from 62.210.113.8 port 27512:11: disconnected by user [preauth]
+Jun 21 08:24:00 ubuntu-soc sshd[4245]: Failed password for invalid user root from 203.0.113.77 port 30185 ssh2
+Jun 21 08:28:00 ubuntu-soc sshd[4274]: Failed password for root from 203.0.113.77 port 27618 ssh2
+Jun 21 08:33:00 ubuntu-soc sshd[4303]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77  user=root
+Jun 21 08:38:00 ubuntu-soc sshd[4332]: Failed password for invalid user ubuntu from 203.0.113.77 port 31668 ssh2
+Jun 21 08:43:00 ubuntu-soc sshd[4361]: Accepted publickey for deploy from 172.16.5.20 port 30033 ssh2: ED25519 SHA256:cbe04f5518b3496f
+Jun 21 08:48:00 ubuntu-soc sudo:   backup : TTY=pts/2 ; PWD=/home/backup ; USER=root ; COMMAND=/usr/bin/usermod -aG sudo ivan
+Jun 21 08:52:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by webadmin(uid=0)
+Jun 21 08:57:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 09:02:00 ubuntu-soc systemd-logind[643]: New session 1113 of user marko.
+Jun 21 09:07:00 ubuntu-soc systemd-logind[654]: Removed session 1114.
+Jun 21 09:12:00 ubuntu-soc CRON[995]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 09:16:00 ubuntu-soc CRON[1008]: pam_unix(cron:session): session closed for user root
+Jun 21 09:21:00 ubuntu-soc sshd[4593]: Accepted password for ivan from 172.16.5.20 port 31393 ssh2
+Jun 21 09:26:00 ubuntu-soc sshd[4622]: Connection closed by authenticating user root 203.0.113.77 port 31446 [preauth]
+Jun 21 09:31:00 ubuntu-soc sshd[4651]: Received disconnect from 62.210.113.8 port 28307:11: disconnected by user [preauth]
+Jun 21 09:36:00 ubuntu-soc sshd[4680]: Failed password for invalid user admin from 203.0.113.77 port 31640 ssh2
+Jun 21 09:40:00 ubuntu-soc sshd[4709]: Failed password for root from 203.0.113.77 port 28413 ssh2
+Jun 21 09:45:00 ubuntu-soc sshd[4738]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.77  user=root
+Jun 21 09:50:00 ubuntu-soc sshd[4767]: Failed password for invalid user ubuntu from 203.0.113.77 port 32733 ssh2
+Jun 21 09:55:00 ubuntu-soc sshd[4796]: Accepted publickey for alice from 172.16.5.20 port 30588 ssh2: ED25519 SHA256:a418332a981f46c4
+Jun 21 10:00:00 ubuntu-soc sudo:   marko : TTY=pts/1 ; PWD=/home/marko ; USER=root ; COMMAND=/usr/bin/passwd ivan
+Jun 21 10:04:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by ivan(uid=0)
+Jun 21 10:09:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 10:14:00 ubuntu-soc systemd-logind[808]: New session 1128 of user backup.
+Jun 21 10:19:00 ubuntu-soc systemd-logind[819]: Removed session 1129.
+Jun 21 10:24:00 ubuntu-soc CRON[1190]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 10:28:00 ubuntu-soc CRON[1203]: pam_unix(cron:session): session closed for user root
+Jun 21 10:33:00 ubuntu-soc sshd[5028]: Accepted password for ivan from 10.0.2.15 port 31828 ssh2
+Jun 21 10:38:00 ubuntu-soc sshd[5057]: Connection closed by authenticating user root 45.83.192.21 port 32901 [preauth]
+Jun 21 10:43:00 ubuntu-soc sshd[5086]: Received disconnect from 185.129.62.14 port 29102:11: disconnected by user [preauth]
+Jun 21 10:48:00 ubuntu-soc sshd[5115]: Failed password for invalid user student from 45.83.192.21 port 33095 ssh2
+Jun 21 10:52:00 ubuntu-soc sshd[5144]: Failed password for root from 45.83.192.21 port 29208 ssh2
+Jun 21 10:57:00 ubuntu-soc sshd[5173]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=45.83.192.21  user=root
+Jun 21 11:02:00 ubuntu-soc sshd[5202]: Failed password for invalid user ubuntu from 45.83.192.21 port 33798 ssh2
+Jun 21 11:07:00 ubuntu-soc sshd[5231]: Accepted publickey for deploy from 10.0.2.15 port 31143 ssh2: ED25519 SHA256:7739234ce9cf4835
+Jun 21 11:12:00 ubuntu-soc sudo:   backup : TTY=pts/0 ; PWD=/home/backup ; USER=root ; COMMAND=/usr/bin/tail -n 50 /var/log/auth.log
+Jun 21 11:16:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by webadmin(uid=0)
+Jun 21 11:21:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 11:26:00 ubuntu-soc systemd-logind[973]: New session 1143 of user marko.
+Jun 21 11:31:00 ubuntu-soc systemd-logind[984]: Removed session 1144.
+Jun 21 11:36:00 ubuntu-soc CRON[1385]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 11:40:00 ubuntu-soc CRON[1398]: pam_unix(cron:session): session closed for user root
+Jun 21 11:45:00 ubuntu-soc sshd[5463]: Accepted password for ivan from 10.0.2.15 port 32263 ssh2
+Jun 21 11:50:00 ubuntu-soc sshd[5492]: Connection closed by authenticating user root 45.83.192.21 port 34356 [preauth]
+Jun 21 11:55:00 ubuntu-soc sshd[5521]: Received disconnect from 185.129.62.14 port 29897:11: disconnected by user [preauth]
+Jun 21 12:00:00 ubuntu-soc sshd[5550]: Failed password for invalid user postgres from 45.83.192.21 port 34550 ssh2
+Jun 21 12:04:00 ubuntu-soc sshd[5579]: Failed password for root from 45.83.192.21 port 30003 ssh2
+Jun 21 12:09:00 ubuntu-soc sshd[5608]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=45.83.192.21  user=root
+Jun 21 12:14:00 ubuntu-soc sshd[5637]: Failed password for invalid user ubuntu from 45.83.192.21 port 34863 ssh2
+Jun 21 12:19:00 ubuntu-soc sshd[5666]: Accepted publickey for alice from 10.0.2.15 port 31698 ssh2: ED25519 SHA256:bdab0d035cbc4be7
+Jun 21 12:24:00 ubuntu-soc sudo:   marko : TTY=pts/3 ; PWD=/home/marko ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh -n 20
+Jun 21 12:28:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by ivan(uid=0)
+Jun 21 12:33:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 12:38:00 ubuntu-soc systemd-logind[1138]: New session 1158 of user backup.
+Jun 21 12:43:00 ubuntu-soc systemd-logind[1149]: Removed session 1159.
+Jun 21 12:48:00 ubuntu-soc CRON[580]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 12:52:00 ubuntu-soc CRON[593]: pam_unix(cron:session): session closed for user root
+Jun 21 12:57:00 ubuntu-soc sshd[5898]: Accepted password for ivan from 10.0.2.15 port 32698 ssh2
+Jun 21 13:02:00 ubuntu-soc sshd[5927]: Connection closed by authenticating user root 45.83.192.21 port 35811 [preauth]
+Jun 21 13:07:00 ubuntu-soc sshd[5956]: Received disconnect from 185.129.62.14 port 30692:11: disconnected by user [preauth]
+Jun 21 13:12:00 ubuntu-soc sshd[5985]: Failed password for invalid user git from 45.83.192.21 port 36005 ssh2
+Jun 21 13:16:00 ubuntu-soc sshd[6014]: Failed password for root from 45.83.192.21 port 30798 ssh2
+Jun 21 13:21:00 ubuntu-soc sshd[6043]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=45.83.192.21  user=root
+Jun 21 13:26:00 ubuntu-soc sshd[6072]: Failed password for invalid user ubuntu from 45.83.192.21 port 35928 ssh2
+Jun 21 13:31:00 ubuntu-soc sshd[6101]: Accepted publickey for deploy from 10.0.2.15 port 32253 ssh2: ED25519 SHA256:7797ab86011d4c25
+Jun 21 13:36:00 ubuntu-soc sudo:   backup : TTY=pts/2 ; PWD=/home/backup ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jun 21 13:40:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by webadmin(uid=0)
+Jun 21 13:45:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 13:50:00 ubuntu-soc systemd-logind[403]: New session 1173 of user marko.
+Jun 21 13:55:00 ubuntu-soc systemd-logind[414]: Removed session 1174.
+Jun 21 14:00:00 ubuntu-soc CRON[775]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 14:04:00 ubuntu-soc CRON[788]: pam_unix(cron:session): session closed for user root
+Jun 21 14:09:00 ubuntu-soc sshd[6333]: Accepted password for ivan from 10.8.0.9 port 33133 ssh2
+Jun 21 14:14:00 ubuntu-soc sshd[6362]: Connection closed by authenticating user root 62.210.113.8 port 37266 [preauth]
+Jun 21 14:19:00 ubuntu-soc sshd[6391]: Received disconnect from 185.91.238.15 port 31487:11: disconnected by user [preauth]
+Jun 21 14:24:00 ubuntu-soc sshd[6420]: Failed password for invalid user support from 62.210.113.8 port 37460 ssh2
+Jun 21 14:28:00 ubuntu-soc sshd[6449]: Failed password for root from 62.210.113.8 port 31593 ssh2
+Jun 21 14:33:00 ubuntu-soc sshd[6478]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=62.210.113.8  user=root
+Jun 21 14:38:00 ubuntu-soc sshd[6507]: Failed password for invalid user ubuntu from 62.210.113.8 port 36993 ssh2
+Jun 21 14:43:00 ubuntu-soc sshd[6536]: Accepted publickey for alice from 10.8.0.9 port 32808 ssh2: ED25519 SHA256:45042b18cfee4cb2
+Jun 21 14:48:00 ubuntu-soc sudo:   marko : TTY=pts/1 ; PWD=/home/marko ; USER=root ; COMMAND=/usr/bin/apt upgrade
+Jun 21 14:52:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by ivan(uid=0)
+Jun 21 14:57:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 15:02:00 ubuntu-soc systemd-logind[568]: New session 1188 of user backup.
+Jun 21 15:07:00 ubuntu-soc systemd-logind[579]: Removed session 1189.
+Jun 21 15:12:00 ubuntu-soc CRON[970]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 15:16:00 ubuntu-soc CRON[983]: pam_unix(cron:session): session closed for user root
+Jun 21 15:21:00 ubuntu-soc sshd[6768]: Accepted password for ivan from 10.8.0.9 port 33568 ssh2
+Jun 21 15:26:00 ubuntu-soc sshd[6797]: Connection closed by authenticating user root 62.210.113.8 port 38721 [preauth]
+Jun 21 15:31:00 ubuntu-soc sshd[6826]: Received disconnect from 185.91.238.15 port 32282:11: disconnected by user [preauth]
+Jun 21 15:36:00 ubuntu-soc sshd[6855]: Failed password for invalid user oracle from 62.210.113.8 port 38915 ssh2
+Jun 21 15:40:00 ubuntu-soc sshd[6884]: Failed password for root from 62.210.113.8 port 32388 ssh2
+Jun 21 15:45:00 ubuntu-soc sshd[6913]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=62.210.113.8  user=root
+Jun 21 15:50:00 ubuntu-soc sshd[6942]: Failed password for invalid user ubuntu from 62.210.113.8 port 38058 ssh2
+Jun 21 15:55:00 ubuntu-soc sshd[6971]: Accepted publickey for deploy from 10.8.0.9 port 33363 ssh2: ED25519 SHA256:05a5587a52704604
+Jun 21 16:00:00 ubuntu-soc sudo:   backup : TTY=pts/0 ; PWD=/home/backup ; USER=root ; COMMAND=/usr/bin/apt update
+Jun 21 16:04:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by webadmin(uid=0)
+Jun 21 16:09:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 16:14:00 ubuntu-soc systemd-logind[733]: New session 1203 of user marko.
+Jun 21 16:19:00 ubuntu-soc systemd-logind[744]: Removed session 1204.
+Jun 21 16:24:00 ubuntu-soc CRON[1165]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 16:28:00 ubuntu-soc CRON[1178]: pam_unix(cron:session): session closed for user root
+Jun 21 16:33:00 ubuntu-soc sshd[7203]: Accepted password for ivan from 10.8.0.9 port 34003 ssh2
+Jun 21 16:38:00 ubuntu-soc sshd[7232]: Connection closed by authenticating user root 62.210.113.8 port 40176 [preauth]
+Jun 21 16:43:00 ubuntu-soc sshd[7261]: Received disconnect from 185.91.238.15 port 33077:11: disconnected by user [preauth]
+Jun 21 16:48:00 ubuntu-soc sshd[7290]: Failed password for invalid user test from 62.210.113.8 port 40370 ssh2
+Jun 21 16:52:00 ubuntu-soc sshd[7319]: Failed password for root from 62.210.113.8 port 33183 ssh2
+Jun 21 16:57:00 ubuntu-soc sshd[7348]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=62.210.113.8  user=root
+Jun 21 17:02:00 ubuntu-soc sshd[7377]: Failed password for invalid user ubuntu from 62.210.113.8 port 39123 ssh2
+Jun 21 17:07:00 ubuntu-soc sshd[7406]: Accepted publickey for alice from 10.8.0.9 port 33918 ssh2: ED25519 SHA256:9310bb3a40224d2f
+Jun 21 17:12:00 ubuntu-soc sudo:   marko : TTY=pts/3 ; PWD=/home/marko ; USER=root ; COMMAND=/usr/bin/id
+Jun 21 17:16:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by ivan(uid=0)
+Jun 21 17:21:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 17:26:00 ubuntu-soc systemd-logind[898]: New session 1218 of user backup.
+Jun 21 17:31:00 ubuntu-soc systemd-logind[909]: Removed session 1219.
+Jun 21 17:36:00 ubuntu-soc CRON[1360]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 17:40:00 ubuntu-soc CRON[1373]: pam_unix(cron:session): session closed for user root
+Jun 21 17:45:00 ubuntu-soc sshd[7638]: Accepted password for ivan from 10.8.0.9 port 34438 ssh2
+Jun 21 17:50:00 ubuntu-soc sshd[7667]: Connection closed by authenticating user root 62.210.113.8 port 41631 [preauth]
+Jun 21 17:55:00 ubuntu-soc sshd[7696]: Received disconnect from 185.91.238.15 port 33872:11: disconnected by user [preauth]
+Jun 21 18:00:00 ubuntu-soc sshd[7725]: Failed password for invalid user root from 62.210.113.8 port 41825 ssh2
+Jun 21 18:04:00 ubuntu-soc sshd[7754]: Failed password for root from 185.129.62.14 port 33978 ssh2
+Jun 21 18:09:00 ubuntu-soc sshd[7783]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.129.62.14  user=root
+Jun 21 18:14:00 ubuntu-soc sshd[7812]: Failed password for invalid user ubuntu from 185.129.62.14 port 40188 ssh2
+Jun 21 18:19:00 ubuntu-soc sshd[7841]: Accepted publickey for deploy from 192.168.1.24 port 34473 ssh2: ED25519 SHA256:2597d12f146a4114
+Jun 21 18:24:00 ubuntu-soc sudo:   backup : TTY=pts/2 ; PWD=/home/backup ; USER=root ; COMMAND=/usr/bin/usermod -aG sudo ivan
+Jun 21 18:28:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by webadmin(uid=0)
+Jun 21 18:33:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 18:38:00 ubuntu-soc systemd-logind[1063]: New session 1233 of user marko.
+Jun 21 18:43:00 ubuntu-soc systemd-logind[1074]: Removed session 1234.
+Jun 21 18:48:00 ubuntu-soc CRON[555]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 18:52:00 ubuntu-soc CRON[568]: pam_unix(cron:session): session closed for user root
+Jun 21 18:57:00 ubuntu-soc sshd[8073]: Accepted password for ivan from 192.168.1.24 port 34873 ssh2
+Jun 21 19:02:00 ubuntu-soc sshd[8102]: Connection closed by authenticating user root 185.129.62.14 port 43086 [preauth]
+Jun 21 19:07:00 ubuntu-soc sshd[8131]: Received disconnect from 91.200.12.44 port 34667:11: disconnected by user [preauth]
+Jun 21 19:12:00 ubuntu-soc sshd[8160]: Failed password for invalid user admin from 185.129.62.14 port 43280 ssh2
+Jun 21 19:16:00 ubuntu-soc sshd[8189]: Failed password for root from 185.129.62.14 port 34773 ssh2
+Jun 21 19:21:00 ubuntu-soc sshd[1218]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.129.62.14  user=root
+Jun 21 19:26:00 ubuntu-soc sshd[1247]: Failed password for invalid user ubuntu from 185.129.62.14 port 41253 ssh2
+Jun 21 19:31:00 ubuntu-soc sshd[1276]: Accepted publickey for alice from 192.168.1.24 port 35028 ssh2: ED25519 SHA256:7dd41747e1534f56
+Jun 21 19:36:00 ubuntu-soc sudo:   marko : TTY=pts/1 ; PWD=/home/marko ; USER=root ; COMMAND=/usr/bin/passwd ivan
+Jun 21 19:40:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by ivan(uid=0)
+Jun 21 19:45:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 19:50:00 ubuntu-soc systemd-logind[328]: New session 1248 of user backup.
+Jun 21 19:55:00 ubuntu-soc systemd-logind[339]: Removed session 1249.
+Jun 21 20:00:00 ubuntu-soc CRON[750]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 20:04:00 ubuntu-soc CRON[763]: pam_unix(cron:session): session closed for user root
+Jun 21 20:09:00 ubuntu-soc sshd[1508]: Accepted password for ivan from 192.168.1.24 port 35308 ssh2
+Jun 21 20:14:00 ubuntu-soc sshd[1537]: Connection closed by authenticating user root 185.129.62.14 port 44541 [preauth]
+Jun 21 20:19:00 ubuntu-soc sshd[1566]: Received disconnect from 91.200.12.44 port 35462:11: disconnected by user [preauth]
+Jun 21 20:24:00 ubuntu-soc sshd[1595]: Failed password for invalid user student from 185.129.62.14 port 44735 ssh2
+Jun 21 20:28:00 ubuntu-soc sshd[1624]: Failed password for root from 185.129.62.14 port 35568 ssh2
+Jun 21 20:33:00 ubuntu-soc sshd[1653]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.129.62.14  user=root
+Jun 21 20:38:00 ubuntu-soc sshd[1682]: Failed password for invalid user ubuntu from 185.129.62.14 port 42318 ssh2
+Jun 21 20:43:00 ubuntu-soc sshd[1711]: Accepted publickey for deploy from 192.168.1.24 port 35583 ssh2: ED25519 SHA256:544a72c0b49e464b
+Jun 21 20:48:00 ubuntu-soc sudo:   backup : TTY=pts/0 ; PWD=/home/backup ; USER=root ; COMMAND=/usr/bin/tail -n 50 /var/log/auth.log
+Jun 21 20:52:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by webadmin(uid=0)
+Jun 21 20:57:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 21:02:00 ubuntu-soc systemd-logind[493]: New session 1263 of user marko.
+Jun 21 21:07:00 ubuntu-soc systemd-logind[504]: Removed session 1264.
+Jun 21 21:12:00 ubuntu-soc CRON[945]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 21:16:00 ubuntu-soc CRON[958]: pam_unix(cron:session): session closed for user root
+Jun 21 21:21:00 ubuntu-soc sshd[1943]: Accepted password for ivan from 192.168.1.24 port 35743 ssh2
+Jun 21 21:26:00 ubuntu-soc sshd[1972]: Connection closed by authenticating user root 185.129.62.14 port 45996 [preauth]
+Jun 21 21:31:00 ubuntu-soc sshd[2001]: Received disconnect from 91.200.12.44 port 36257:11: disconnected by user [preauth]
+Jun 21 21:36:00 ubuntu-soc sshd[2030]: Failed password for invalid user postgres from 185.129.62.14 port 46190 ssh2
+Jun 21 21:40:00 ubuntu-soc sshd[2059]: Failed password for root from 185.129.62.14 port 36363 ssh2
+Jun 21 21:45:00 ubuntu-soc sshd[2088]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.129.62.14  user=root
+Jun 21 21:50:00 ubuntu-soc sshd[2117]: Failed password for invalid user ubuntu from 185.129.62.14 port 43383 ssh2
+Jun 21 21:55:00 ubuntu-soc sshd[2146]: Accepted publickey for alice from 192.168.1.24 port 36138 ssh2: ED25519 SHA256:00974113f59a4ea6
+Jun 21 22:00:00 ubuntu-soc sudo:   marko : TTY=pts/3 ; PWD=/home/marko ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh -n 20
+Jun 21 22:04:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by ivan(uid=0)
+Jun 21 22:09:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 22:14:00 ubuntu-soc systemd-logind[658]: New session 1278 of user backup.
+Jun 21 22:19:00 ubuntu-soc systemd-logind[669]: Removed session 1279.
+Jun 21 22:24:00 ubuntu-soc CRON[1140]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 22:28:00 ubuntu-soc CRON[1153]: pam_unix(cron:session): session closed for user root
+Jun 21 22:33:00 ubuntu-soc sshd[2378]: Accepted password for ivan from 172.16.5.20 port 36178 ssh2
+Jun 21 22:38:00 ubuntu-soc sshd[2407]: Connection closed by authenticating user root 185.91.238.15 port 47451 [preauth]
+Jun 21 22:43:00 ubuntu-soc sshd[2436]: Received disconnect from 203.0.113.77 port 37052:11: disconnected by user [preauth]
+Jun 21 22:48:00 ubuntu-soc sshd[2465]: Failed password for invalid user git from 185.91.238.15 port 47645 ssh2
+Jun 21 22:52:00 ubuntu-soc sshd[2494]: Failed password for root from 185.91.238.15 port 37158 ssh2
+Jun 21 22:57:00 ubuntu-soc sshd[2523]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.91.238.15  user=root
+Jun 21 23:02:00 ubuntu-soc sshd[2552]: Failed password for invalid user ubuntu from 185.91.238.15 port 44448 ssh2
+Jun 21 23:07:00 ubuntu-soc sshd[2581]: Accepted publickey for deploy from 172.16.5.20 port 36693 ssh2: ED25519 SHA256:97c5af4775754664
+Jun 21 23:12:00 ubuntu-soc sudo:   backup : TTY=pts/2 ; PWD=/home/backup ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Jun 21 23:16:00 ubuntu-soc sudo: pam_unix(sudo:session): session opened for user root by webadmin(uid=0)
+Jun 21 23:21:00 ubuntu-soc sudo: pam_unix(sudo:session): session closed for user root
+Jun 21 23:26:00 ubuntu-soc systemd-logind[823]: New session 1293 of user marko.
+Jun 21 23:31:00 ubuntu-soc systemd-logind[834]: Removed session 1294.
+Jun 21 23:36:00 ubuntu-soc CRON[1335]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jun 21 23:40:00 ubuntu-soc CRON[1348]: pam_unix(cron:session): session closed for user root
+Jun 21 23:45:00 ubuntu-soc sshd[2813]: Accepted password for ivan from 172.16.5.20 port 36613 ssh2
+Jun 21 23:50:00 ubuntu-soc sshd[2842]: Connection closed by authenticating user root 185.91.238.15 port 48906 [preauth]
+Jun 21 23:55:00 ubuntu-soc sshd[2871]: Received disconnect from 203.0.113.77 port 37847:11: disconnected by user [preauth]
